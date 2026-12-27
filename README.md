@@ -4,7 +4,7 @@ Software Engineer based in Sydney, Australia, originally from Auckland, New Zeal
 
 Experienced in designing, building, and maintaining full-stack applications using JavaScript, TypeScript, Node.js, Express, PostgreSQL, Redis, React, and modern web technologies.
 
-Skilled in Python and Java, with experience in AWS, CI/CD pipelines, authentication and authorisation, RESTful APIs, distributed systems, computer networking, and AI-assisted software development using tools such as Claude, Codex, and Cursor.
+Skilled in Python and Java, with experience in AWS, CI/CD pipelines, authentication and authorisation, RESTful APIs, distributed systems, computer networking, and AI-assisted software development using tools such as Claude, Codex, and Cursor (Grok Build).
 
 ### Feel free to contact me:
 
